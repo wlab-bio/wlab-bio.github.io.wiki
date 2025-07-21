@@ -27,7 +27,7 @@ Welcome to the Weinstein Lab's central knowledge base at the University of Chica
 4. **Access**: [ID Badge & Key Procedures](./Onboarding/Access-Procedures)
 
 ### For Existing Members
-- **📅 Lab Meetings**: Tuesdays 9:00-10:30am (Zoom/N416)
+- **📅 Lab Meetings**: Mondays 12:00-1:30pm (N416)
 - **📦 Deliveries**: [Package Handling Protocol](./Protocols/Deliveries)
 - **🔄 Recent Updates**: [What's New](./Updates)
 - **❓ Quick Help**: [FAQ](./FAQ) • [Emergency Procedures](./Emergency)
